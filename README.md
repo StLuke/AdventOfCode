@@ -1,16 +1,21 @@
-# Advent of Code 2025
+# Advent of Code
 
-This repository contains solutions for [Advent of Code 2025](https://adventofcode.com/) challenges.
+This repository contains solutions for [Advent of Code](https://adventofcode.com/) challenges, organized by year.
 
 ## Project Structure
 
-Each challenge is organized in its own directory:
+Each year has its own top-level folder, and each challenge is organized in its own directory within it:
 ```
-dayXX/
-├── solution.py     # Main solution script
-├── input.txt       # Puzzle input (not committed to git)
-├── example.txt     # Example input from problem description
-└── README.md       # Problem description and notes (optional)
+2025/
+└── dayXX/
+    ├── solution.py     # Main solution script
+    ├── input.txt       # Puzzle input (not committed to git)
+    ├── example.txt     # Example input from problem description
+    └── README.md       # Problem description and notes (optional)
+
+2026/
+└── dayXX/
+    └── ...
 ```
 
 ## Setup
@@ -29,7 +34,7 @@ dayXX/
 
 Navigate to the specific day's directory and run the solution:
 ```bash
-cd day01
+cd 2025/day01
 python solution.py
 ```
 
